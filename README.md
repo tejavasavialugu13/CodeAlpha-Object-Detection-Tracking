@@ -43,7 +43,6 @@ CodeAlpha-Object-Detection-Tracking/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-└── object-detection-preview.png
 ```
 
 ## ⚙️ Installation and Setup
