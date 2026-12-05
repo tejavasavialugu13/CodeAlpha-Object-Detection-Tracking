@@ -1,118 +1,125 @@
-# AI Object Detection and Tracking using YOLO11 and Deep SORT
+# 🤖 AI Object Detection and Tracking using YOLO11 and Deep SORT
 
-## Project Overview
-This project is developed as part of the CodeAlpha Artificial Intelligence Internship (Task 4).
+A real-time AI-powered object detection and tracking application built using Python, YOLO11n, OpenCV, and Deep SORT.
 
-It is a real-time AI-based object detection and tracking system that uses the YOLO11n pre-trained model for object detection and the Deep SORT algorithm for object tracking.
+Developed as part of the **CodeAlpha Artificial Intelligence Internship – Task 4**.
 
-The system captures live video through a webcam, detects multiple objects, assigns unique tracking IDs, and displays bounding boxes around detected objects.
+## 🚀 Project Overview
 
-## Features
-- Real-time object detection using a webcam.
-- Object detection using the YOLO11n pre-trained model.
-- Object tracking using Deep SORT.
-- Bounding boxes around detected objects.
-- Displays object names and unique tracking IDs.
-- Live video processing using OpenCV.
-- Easy-to-use implementation.
+This project detects objects through a live webcam feed and tracks them using unique tracking IDs.
 
-## Technologies Used
-- **Python** – Programming language.
-- **OpenCV** – Webcam access and image processing.
-- **YOLO11n** – Pre-trained object detection model.
-- **Deep SORT** – Object tracking algorithm.
-- **PyTorch** – Deep learning framework.
-- **Ultralytics** – YOLO model implementation.
+YOLO11n identifies objects in each video frame, while Deep SORT tracks detected objects across frames.
 
-## Project Structure
+## ✨ Features
+
+- Real-time object detection using webcam
+- YOLO11n pre-trained detection model
+- Object tracking using Deep SORT
+- Green bounding boxes around detected objects
+- Unique tracking IDs
+- Live video processing using OpenCV
+
+## 📸 Project Output
+
+The following screenshot demonstrates the application detecting a person and assigning a tracking ID.
+
+![Object Detection Output](object-detection-preview.png)
+
+## 🛠️ Technologies Used
+
+- Python
+- YOLO11n
+- OpenCV
+- Deep SORT
+- PyTorch
+- Ultralytics
+
+## 📂 Project Structure
 
 ```text
-CodeAlpha_Object_Detection_Tracking/
+CodeAlpha-Object-Detection-Tracking/
 │
 ├── object_detection.py
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-└── yolo11n.pt  (downloaded automatically when required)
+└── object-detection-preview.png
 ```
 
-## Installation and Setup
+## ⚙️ Installation and Setup
 
-### 1. Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/tejavasavialugu13/CodeAlpha-Object-Detection-Tracking.git
 ```
 
-### 2. Navigate to the Project Folder
+### 2. Navigate to the project folder
 
 ```bash
 cd CodeAlpha-Object-Detection-Tracking
 ```
 
-### 3. Create a Virtual Environment
+### 3. Create a virtual environment
 
 ```bash
 python3 -m venv .venv
 ```
 
-### 4. Activate the Virtual Environment
-
-For macOS and Linux:
+### 4. Activate the environment
 
 ```bash
 source .venv/bin/activate
 ```
 
-### 5. Install Required Libraries
+### 5. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 pip install "setuptools<81"
 ```
 
-### 6. Run the Project
+### 6. Run the application
 
 ```bash
 python object_detection.py
 ```
 
-The YOLO11n model weights are downloaded automatically by Ultralytics if they are not already available locally.
+The YOLO11n model weights are downloaded automatically by Ultralytics when required.
 
-## How It Works
+Press **Q** to stop the detection window.
 
-1. The webcam captures live video using OpenCV.
-2. YOLO11n processes each video frame and detects objects.
-3. The detected object coordinates, confidence scores, and class labels are passed to Deep SORT.
-4. Deep SORT tracks objects across frames and assigns unique tracking IDs.
-5. OpenCV displays bounding boxes, object labels, and tracking IDs in real time.
-6. Press **Q** to stop the detection and close the webcam window.
+## 🔍 How It Works
 
-## Output
+1. OpenCV captures live video through the webcam.
+2. YOLO11n detects objects in each frame.
+3. Detection results are passed to Deep SORT.
+4. Deep SORT tracks objects and assigns unique IDs.
+5. OpenCV displays bounding boxes, object labels, and tracking IDs.
 
-The application displays a live webcam window with:
-- Detected object names.
-- Green bounding boxes.
-- Unique tracking IDs for tracked objects.
-
-## Requirements
+## 💻 System Requirements
 
 - Python 3
 - Webcam
 - Internet connection for initial model download
-- Required Python libraries listed in `requirements.txt`
+- Required Python libraries
 
-**Note for macOS users:** Allow camera access to Terminal or VS Code under System Settings → Privacy & Security → Camera.
+**macOS users:** Allow camera access to Terminal or VS Code under System Settings → Privacy & Security → Camera.
 
-## Conclusion
+## 🎓 Internship Details
 
-This project demonstrates real-time object detection and tracking using YOLO11n, OpenCV, and Deep SORT. It provides practical experience in computer vision, deep learning, and object tracking.
+- Organization: CodeAlpha
+- Domain: Artificial Intelligence
+- Task: Task 4 – Object Detection and Tracking
 
-## Internship Details
+## 👩‍💻 Author
 
-**Organization:** CodeAlpha  
-**Domain:** Artificial Intelligence  
-**Task:** Task 4 – Object Detection and Tracking
+**Teja Vasavi**
 
-**GitHub Repository:**  
-https://github.com/tejavasavialugu13/CodeAlpha-Object-Detection-Tracking
+B.Tech – Computer Science and Engineering (AI & ML)
+
+GitHub: [@tejavasavialugu13](https://github.com/tejavasavialugu13)
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
